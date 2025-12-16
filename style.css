@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    font-size: 24px;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 100vh;
+    background-color: rgb(rgb(93, 35, 35), green, blue);
+}
+
+.container {
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+button {
+    width: fit-content;
+}
